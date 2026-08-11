@@ -1,0 +1,35 @@
+{
+  "mode": "paper",
+  "venue": "lighter",
+  "chain": "Emerging L2 / appchain",
+  "model": "CLOB rival to Hyperliquid",
+  "symbol": "BTC",
+  "loopIntervalMs": 400,
+  "paper": {
+    "initialEquityUsd": 10000,
+    "feeBps": 6,
+    "slippageBps": 4,
+    "volatility": 0.014
+  },
+  "risk": {
+    "maxDailyLossUsd": 300,
+    "maxDrawdownPct": 10,
+    "maxNotionalUsd": 8000,
+    "maxPositionUsd": 3000,
+    "maxLeverage": 5,
+    "killSwitch": false
+  },
+  "live": {
+    "confirmRequired": true,
+    "dryRunOrders": true
+  },
+  "strategy": {
+    "type": "emerging_clob",
+    "pointsWeight": 0.15,
+    "minExpectedEdgeBps": 12,
+    "riskPerTradePct": 0.35,
+    "maxTradesPerDay": 10,
+    "makerBias": true,
+    "hardPnlStopUsd": 200
+  }
+}
